@@ -1,0 +1,1014 @@
+{
+ "audit": {
+  "agree": 60,
+  "annotators": 1,
+  "by_class": {
+   "co_declared": 10,
+   "new_only": 10,
+   "old_only": 40
+  },
+  "by_class_disagreement_upper95_pct": {
+   "co_declared": 25.89,
+   "new_only": 25.89,
+   "old_only": 7.22
+  },
+  "disagreement_upper95_pct": 4.87,
+  "n": 60,
+  "seed": 8202
+ },
+ "census": true,
+ "co_declaration": {
+  "k": 306,
+  "n_old_edges": 19090,
+  "pct": 1.6
+ },
+ "counting": {
+  "excluded_unique": "unique keys with no headline-eligible occurrence, once per tag carried",
+  "exclusion_tags": "independent and overlapping; sensitivities relax exactly the named tag(s)",
+  "headline": "unique-edge: old_only (downstream, old), co_declared (downstream, old, new), new_only (downstream, new)",
+  "pair_edge": "labelled sensitivity only: shared replacements counted once per pair",
+  "subgroup_attribution": "category of generating pair(s); disagreement -> mixed, never forced; each dimension partitions the headline"
+ },
+ "excluded_by_class_pair_edge": {
+  "abandoned_downstream": {
+   "co_declared": 183,
+   "new_only": 229552,
+   "old_only": 7132
+  },
+  "same_vendor": {
+   "co_declared": 96,
+   "new_only": 21323,
+   "old_only": 2638
+  },
+  "self_edge": {
+   "co_declared": 0,
+   "new_only": 484,
+   "old_only": 5
+  },
+  "unknown_meta": {
+   "co_declared": 0,
+   "new_only": 0,
+   "old_only": 0
+  }
+ },
+ "excluded_by_class_unique_edge": {
+  "abandoned_downstream": {
+   "co_declared": 183,
+   "new_only": 52790,
+   "old_only": 7132
+  },
+  "same_vendor": {
+   "co_declared": 96,
+   "new_only": 13040,
+   "old_only": 2638
+  },
+  "self_edge": {
+   "co_declared": 0,
+   "new_only": 484,
+   "old_only": 5
+  },
+  "unknown_meta": {
+   "co_declared": 0,
+   "new_only": 0,
+   "old_only": 0
+  }
+ },
+ "excluded_overlap_same_and_abandoned": {
+  "pair_edge": 6681,
+  "unique_edge": 4923
+ },
+ "excluded_pair_edge": {
+  "abandoned_downstream": 236867,
+  "same_vendor": 24057,
+  "self_edge": 489,
+  "unknown_meta": 0
+ },
+ "excluded_unique_edge": {
+  "abandoned_downstream": 60105,
+  "same_vendor": 15774,
+  "self_edge": 489,
+  "unknown_meta": 0
+ },
+ "fetch_date": "2026-12-24",
+ "funnel": {
+  "abandoned_no_replacement": 37694,
+  "abandoned_nonpackage_replacement": 902,
+  "frame_pairs": 9261,
+  "not_abandoned": 433961,
+  "replacement_abandoned": 1589,
+  "replacement_missing": 530,
+  "self_replacement": 555,
+  "total_packages": 484492,
+  "unparseable_entry": 0
+ },
+ "headline": {
+  "composition_pct": {
+   "co_declared": 0.07,
+   "new_only": 95.64,
+   "old_only": 4.29
+  },
+  "counts": {
+   "co_declared": 306,
+   "new_only": 418913,
+   "old_only": 18784
+  },
+  "denominator": 438003,
+  "old_only_k": 18784,
+  "residual_pct": 4.29
+ },
+ "ideation_pilot_claim": {
+  "deprecated_with_replacement": 5502,
+  "pct": 18.8,
+  "unique_direct_edges": 18796,
+  "unmigrated": 3534,
+  "with_dependers": 5501
+ },
+ "pair_edge_share": {
+  "composition_pct": {
+   "co_declared": 0.01,
+   "new_only": 99.07,
+   "old_only": 0.92
+  },
+  "counts": {
+   "co_declared": 306,
+   "new_only": 2022781,
+   "old_only": 18784
+  },
+  "denominator": 2041871,
+  "old_only_k": 18784,
+  "residual_pct": 0.92
+ },
+ "pair_level": {
+  "old_only_per_pair_max": 1004,
+  "old_only_per_pair_median": 0,
+  "pairs": 9261,
+  "pairs_no_eligible_old_edge": 8292,
+  "pairs_with_old_only": 944,
+  "pairs_with_old_only_pct_of_union_pairs": 28.53,
+  "pairs_with_union_edge": 3309
+ },
+ "pair_share_stats": {
+  "mean_pct": 12.74,
+  "median_pct": 0.0,
+  "n_union_pairs": 3309,
+  "pairs_share_0": 2365,
+  "pairs_share_100": 223
+ },
+ "pilot": {
+  "co_declared": 0,
+  "new_edges": 805,
+  "old_edges": 64,
+  "pairs": 48,
+  "pairs_with_old_dependent": 12,
+  "seed": 8201
+ },
+ "project": "P082 DeprecationDebt",
+ "project_classes": {
+  "co_declared": 10,
+  "co_declared+new_only": 186,
+  "co_declared+new_only+old_only": 94,
+  "co_declared+old_only": 2,
+  "new_only": 201584,
+  "new_only+old_only": 8503,
+  "old_only": 5020
+ },
+ "project_level": {
+  "residual_pct": 6.32,
+  "unique_downstream_old_only": 13619,
+  "unique_downstream_union": 215399
+ },
+ "sensitivities": {
+  "include_abandoned_downstream": {
+   "composition_pct": {
+    "co_declared": 0.08,
+    "new_only": 95.1,
+    "old_only": 4.82
+   },
+   "counts": {
+    "co_declared": 402,
+    "new_only": 469307,
+    "old_only": 23798
+   },
+   "denominator": 493507,
+   "old_only_k": 23798,
+   "residual_pct": 4.82
+  },
+  "include_both": {
+   "composition_pct": {
+    "co_declared": 0.1,
+    "new_only": 94.71,
+    "old_only": 5.19
+   },
+   "counts": {
+    "co_declared": 498,
+    "new_only": 482025,
+    "old_only": 26436
+   },
+   "denominator": 508959,
+   "old_only_k": 26436,
+   "residual_pct": 5.19
+  },
+  "include_same_vendor": {
+   "composition_pct": {
+    "co_declared": 0.07,
+    "new_only": 95.63,
+    "old_only": 4.3
+   },
+   "counts": {
+    "co_declared": 315,
+    "new_only": 429235,
+    "old_only": 19304
+   },
+   "denominator": 448854,
+   "old_only_k": 19304,
+   "residual_pct": 4.3
+  }
+ },
+ "sensitivities_pair_edge": {
+  "include_abandoned_downstream": {
+   "composition_pct": {
+    "co_declared": 0.02,
+    "new_only": 98.93,
+    "old_only": 1.05
+   },
+   "counts": {
+    "co_declared": 402,
+    "new_only": 2247857,
+    "old_only": 23798
+   },
+   "denominator": 2272057,
+   "old_only_k": 23798,
+   "residual_pct": 1.05
+  },
+  "include_both": {
+   "composition_pct": {
+    "co_declared": 0.02,
+    "new_only": 98.83,
+    "old_only": 1.15
+   },
+   "counts": {
+    "co_declared": 498,
+    "new_only": 2269180,
+    "old_only": 26436
+   },
+   "denominator": 2296114,
+   "old_only_k": 26436,
+   "residual_pct": 1.15
+  },
+  "include_same_vendor": {
+   "composition_pct": {
+    "co_declared": 0.02,
+    "new_only": 99.05,
+    "old_only": 0.94
+   },
+   "counts": {
+    "co_declared": 315,
+    "new_only": 2039628,
+    "old_only": 19304
+   },
+   "denominator": 2059247,
+   "old_only_k": 19304,
+   "residual_pct": 0.94
+  }
+ },
+ "snapshot_bytes": 61411201,
+ "snapshot_sha256": "1a11b08a6fc0bf20d6ee1715621b591c3e72a279c39b5fe41008bb840f53981d",
+ "subgroups_pair_edge": {
+  "old_type_library": {
+   "composition_pct": {
+    "co_declared": 0.01,
+    "new_only": 99.16,
+    "old_only": 0.83
+   },
+   "counts": {
+    "co_declared": 213,
+    "new_only": 1774235,
+    "old_only": 14798
+   },
+   "denominator": 1789246,
+   "old_only_k": 14798,
+   "residual_pct": 0.83
+  },
+  "old_type_other": {
+   "composition_pct": {
+    "co_declared": 0.04,
+    "new_only": 98.39,
+    "old_only": 1.58
+   },
+   "counts": {
+    "co_declared": 93,
+    "new_only": 248546,
+    "old_only": 3986
+   },
+   "denominator": 252625,
+   "old_only_k": 3986,
+   "residual_pct": 1.58
+  },
+  "pair_cross_vendor": {
+   "composition_pct": {
+    "co_declared": 0.01,
+    "new_only": 99.21,
+    "old_only": 0.78
+   },
+   "counts": {
+    "co_declared": 167,
+    "new_only": 1976764,
+    "old_only": 15579
+   },
+   "denominator": 1992510,
+   "old_only_k": 15579,
+   "residual_pct": 0.78
+  },
+  "pair_same_vendor": {
+   "composition_pct": {
+    "co_declared": 0.28,
+    "new_only": 93.23,
+    "old_only": 6.49
+   },
+   "counts": {
+    "co_declared": 139,
+    "new_only": 46017,
+    "old_only": 3205
+   },
+   "denominator": 49361,
+   "old_only_k": 3205,
+   "residual_pct": 6.49
+  }
+ },
+ "subgroups_unique_edge": {
+  "old_type": {
+   "library": {
+    "composition_pct": {
+     "co_declared": 0.07,
+     "new_only": 95.06,
+     "old_only": 4.87
+    },
+    "counts": {
+     "co_declared": 213,
+     "new_only": 288915,
+     "old_only": 14798
+    },
+    "denominator": 303926,
+    "old_only_k": 14798,
+    "residual_pct": 4.87
+   },
+   "mixed": {
+    "composition_pct": {
+     "co_declared": 0.0,
+     "new_only": 100.0,
+     "old_only": 0.0
+    },
+    "counts": {
+     "co_declared": 0,
+     "new_only": 86793,
+     "old_only": 0
+    },
+    "denominator": 86793,
+    "old_only_k": 0,
+    "residual_pct": 0.0
+   },
+   "other": {
+    "composition_pct": {
+     "co_declared": 0.2,
+     "new_only": 91.37,
+     "old_only": 8.43
+    },
+    "counts": {
+     "co_declared": 93,
+     "new_only": 43205,
+     "old_only": 3986
+    },
+    "denominator": 47284,
+    "old_only_k": 3986,
+    "residual_pct": 8.43
+   }
+  },
+  "pair_vendor": {
+   "cross_vendor_pair": {
+    "composition_pct": {
+     "co_declared": 0.04,
+     "new_only": 96.14,
+     "old_only": 3.82
+    },
+    "counts": {
+     "co_declared": 167,
+     "new_only": 391818,
+     "old_only": 15579
+    },
+    "denominator": 407564,
+    "old_only_k": 15579,
+    "residual_pct": 3.82
+   },
+   "mixed": {
+    "composition_pct": {
+     "co_declared": 0.0,
+     "new_only": 100.0,
+     "old_only": 0.0
+    },
+    "counts": {
+     "co_declared": 0,
+     "new_only": 16787,
+     "old_only": 0
+    },
+    "denominator": 16787,
+    "old_only_k": 0,
+    "residual_pct": 0.0
+   },
+   "same_vendor_pair": {
+    "composition_pct": {
+     "co_declared": 1.02,
+     "new_only": 75.51,
+     "old_only": 23.48
+    },
+    "counts": {
+     "co_declared": 139,
+     "new_only": 10308,
+     "old_only": 3205
+    },
+    "denominator": 13652,
+    "old_only_k": 3205,
+    "residual_pct": 23.48
+   }
+  }
+ },
+ "targets_fetched": 17160,
+ "top_pairs_by_old_only": [
+  {
+   "co_declared": 2,
+   "excluded": {
+    "abandoned_downstream": 154,
+    "same_vendor": 1,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "spatie/laravel-html",
+   "new_only": 77,
+   "old": "laravelcollective/html",
+   "old_only": 1004
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 343,
+    "same_vendor": 6,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "symfony/flex",
+   "new_only": 719,
+   "old": "silex/silex",
+   "old_only": 754
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 197,
+    "same_vendor": 0,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-mvc-skeleton",
+   "new_only": 0,
+   "old": "zendframework/zendframework",
+   "old_only": 750
+  },
+  {
+   "co_declared": 5,
+   "excluded": {
+    "abandoned_downstream": 247,
+    "same_vendor": 32,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "symfony/mailer",
+   "new_only": 1100,
+   "old": "swiftmailer/swiftmailer",
+   "old_only": 672
+  },
+  {
+   "co_declared": 4,
+   "excluded": {
+    "abandoned_downstream": 68,
+    "same_vendor": 2,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "yiisoft/yii2-symfonymailer",
+   "new_only": 69,
+   "old": "yiisoft/yii2-swiftmailer",
+   "old_only": 647
+  },
+  {
+   "co_declared": 5,
+   "excluded": {
+    "abandoned_downstream": 260,
+    "same_vendor": 31,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "symfony/mailer",
+   "new_only": 1100,
+   "old": "symfony/swiftmailer-bundle",
+   "old_only": 617
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 340,
+    "same_vendor": 45,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-servicemanager",
+   "new_only": 473,
+   "old": "zendframework/zend-servicemanager",
+   "old_only": 598
+  },
+  {
+   "co_declared": 8,
+   "excluded": {
+    "abandoned_downstream": 3539,
+    "same_vendor": 13,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33360,
+   "old": "guzzle/guzzle",
+   "old_only": 547
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 240,
+    "same_vendor": 20,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-mvc",
+   "new_only": 272,
+   "old": "zendframework/zend-mvc",
+   "old_only": 399
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 273,
+    "same_vendor": 105,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-stdlib",
+   "new_only": 338,
+   "old": "zendframework/zend-stdlib",
+   "old_only": 378
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 184,
+    "same_vendor": 5,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-diactoros",
+   "new_only": 566,
+   "old": "zendframework/zend-diactoros",
+   "old_only": 376
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 149,
+    "same_vendor": 27,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "illuminate/collections",
+   "new_only": 728,
+   "old": "tightenco/collect",
+   "old_only": 348
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 150,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-modulemanager",
+   "new_only": 150,
+   "old": "zendframework/zend-modulemanager",
+   "old_only": 298
+  },
+  {
+   "co_declared": 9,
+   "excluded": {
+    "abandoned_downstream": 140,
+    "same_vendor": 2,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "phpoffice/phpspreadsheet",
+   "new_only": 1343,
+   "old": "phpoffice/phpexcel",
+   "old_only": 282
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 172,
+    "same_vendor": 40,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "laminas/laminas-http",
+   "new_only": 209,
+   "old": "zendframework/zend-http",
+   "old_only": 255
+  }
+ ],
+ "top_pairs_by_union": [
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 4254,
+    "same_vendor": 47,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "illuminate/support",
+   "new_only": 42588,
+   "old": "tekton/support",
+   "old_only": 0
+  },
+  {
+   "co_declared": 1,
+   "excluded": {
+    "abandoned_downstream": 4258,
+    "same_vendor": 63,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "illuminate/support",
+   "new_only": 42583,
+   "old": "dragon-code/support",
+   "old_only": 2
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 4238,
+    "same_vendor": 57,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "illuminate/support",
+   "new_only": 42582,
+   "old": "graham-campbell/passwd",
+   "old_only": 0
+  },
+  {
+   "co_declared": 8,
+   "excluded": {
+    "abandoned_downstream": 3539,
+    "same_vendor": 13,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33360,
+   "old": "guzzle/guzzle",
+   "old_only": 547
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3392,
+    "same_vendor": 11,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "kdyby/curl",
+   "old_only": 7
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3390,
+    "same_vendor": 11,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "jyggen/curl",
+   "old_only": 5
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3389,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "discordier/httprequestextended",
+   "old_only": 1
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "half2me/curlx",
+   "old_only": 1
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "bulton-fr/call-curl",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "christian-pletz/downloader",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "corex/client",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "jolicht/apigility-client",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "ngsoft/curl",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "p/iris",
+   "old_only": 0
+  },
+  {
+   "co_declared": 0,
+   "excluded": {
+    "abandoned_downstream": 3388,
+    "same_vendor": 10,
+    "self_edge": 0,
+    "unknown_meta": 0
+   },
+   "new": "guzzlehttp/guzzle",
+   "new_only": 33368,
+   "old": "phyrexia/http",
+   "old_only": 0
+  }
+ ],
+ "union_size_bins_pair_edge": {
+  "0": {
+   "composition_pct": {
+    "co_declared": null,
+    "new_only": null,
+    "old_only": null
+   },
+   "counts": {
+    "co_declared": 0,
+    "new_only": 0,
+    "old_only": 0
+   },
+   "denominator": 0,
+   "old_only_k": 0,
+   "residual_pct": null
+  },
+  "1": {
+   "composition_pct": {
+    "co_declared": 0.27,
+    "new_only": 80.22,
+    "old_only": 19.51
+   },
+   "counts": {
+    "co_declared": 2,
+    "new_only": 592,
+    "old_only": 144
+   },
+   "denominator": 738,
+   "old_only_k": 144,
+   "residual_pct": 19.51
+  },
+  "2-5": {
+   "composition_pct": {
+    "co_declared": 0.31,
+    "new_only": 84.69,
+    "old_only": 15.0
+   },
+   "counts": {
+    "co_declared": 7,
+    "new_only": 1919,
+    "old_only": 340
+   },
+   "denominator": 2266,
+   "old_only_k": 340,
+   "residual_pct": 15.0
+  },
+  "21-100": {
+   "composition_pct": {
+    "co_declared": 0.09,
+    "new_only": 92.6,
+    "old_only": 7.31
+   },
+   "counts": {
+    "co_declared": 28,
+    "new_only": 27360,
+    "old_only": 2160
+   },
+   "denominator": 29548,
+   "old_only_k": 2160,
+   "residual_pct": 7.31
+  },
+  "6-20": {
+   "composition_pct": {
+    "co_declared": 0.08,
+    "new_only": 87.12,
+    "old_only": 12.79
+   },
+   "counts": {
+    "co_declared": 5,
+    "new_only": 5149,
+    "old_only": 756
+   },
+   "denominator": 5910,
+   "old_only_k": 756,
+   "residual_pct": 12.79
+  },
+  ">100": {
+   "composition_pct": {
+    "co_declared": 0.01,
+    "new_only": 99.22,
+    "old_only": 0.77
+   },
+   "counts": {
+    "co_declared": 264,
+    "new_only": 1987761,
+    "old_only": 15384
+   },
+   "denominator": 2003409,
+   "old_only_k": 15384,
+   "residual_pct": 0.77
+  }
+ },
+ "union_size_bins_unique_edge": {
+  "1": {
+   "composition_pct": {
+    "co_declared": 0.31,
+    "new_only": 77.4,
+    "old_only": 22.29
+   },
+   "counts": {
+    "co_declared": 2,
+    "new_only": 500,
+    "old_only": 144
+   },
+   "denominator": 646,
+   "old_only_k": 144,
+   "residual_pct": 22.29
+  },
+  "2-5": {
+   "composition_pct": {
+    "co_declared": 0.36,
+    "new_only": 82.07,
+    "old_only": 17.57
+   },
+   "counts": {
+    "co_declared": 7,
+    "new_only": 1588,
+    "old_only": 340
+   },
+   "denominator": 1935,
+   "old_only_k": 340,
+   "residual_pct": 17.57
+  },
+  "21-100": {
+   "composition_pct": {
+    "co_declared": 0.15,
+    "new_only": 88.35,
+    "old_only": 11.51
+   },
+   "counts": {
+    "co_declared": 28,
+    "new_only": 16586,
+    "old_only": 2160
+   },
+   "denominator": 18774,
+   "old_only_k": 2160,
+   "residual_pct": 11.51
+  },
+  "6-20": {
+   "composition_pct": {
+    "co_declared": 0.11,
+    "new_only": 83.45,
+    "old_only": 16.45
+   },
+   "counts": {
+    "co_declared": 5,
+    "new_only": 3836,
+    "old_only": 756
+   },
+   "denominator": 4597,
+   "old_only_k": 756,
+   "residual_pct": 16.45
+  },
+  ">100": {
+   "composition_pct": {
+    "co_declared": 0.06,
+    "new_only": 96.19,
+    "old_only": 3.74
+   },
+   "counts": {
+    "co_declared": 264,
+    "new_only": 395570,
+    "old_only": 15384
+   },
+   "denominator": 411218,
+   "old_only_k": 15384,
+   "residual_pct": 3.74
+  },
+  "mixed": {
+   "composition_pct": {
+    "co_declared": 0.0,
+    "new_only": 100.0,
+    "old_only": 0.0
+   },
+   "counts": {
+    "co_declared": 0,
+    "new_only": 833,
+    "old_only": 0
+   },
+   "denominator": 833,
+   "old_only_k": 0,
+   "residual_pct": 0.0
+  }
+ },
+ "unique_replacements": 7899
+}

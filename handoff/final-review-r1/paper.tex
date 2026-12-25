@@ -1,0 +1,266 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\title{DeprecationDebt: Residual Direct-Dependency Edges on Abandoned
+Packagist Packages That Name a Replacement}
+\author{P082 factory project}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a Packagist maintainer abandons a package, Composer's \texttt{abandoned}
+field can name a recommended replacement. We census every such pair whose
+replacement exists and is not itself abandoned (9,261 pairs)
+and classify the direct runtime declaration edges of downstream packages
+toward the abandoned package and its replacement. Excluding downstream
+packages that are themselves abandoned or share a vendor with either side,
+4.29\% of eligible direct edges (18,784/438,003)
+still point only at the abandoned package, 0.07\% point at both,
+and 95.64\% point only at the replacement. This residual
+old-edge share is not a migration rate of former users: replacement-only
+edges include adopters who may never have used the abandoned package. We
+ship a CLI implementing the same classification for a single pair or a
+single downstream project.
+\end{abstract}
+
+\section{Introduction}
+Packagist is the default Composer repository for PHP. A maintainer who stops
+maintaining a package can mark it abandoned, optionally naming a recommended
+alternative in the \texttt{abandoned} field \cite{composer-schema}. Composer
+warns at install time, but no ecosystem-level accounting existed, to our
+searched knowledge, of how much direct declaration mass remains on abandoned
+packages that already name a replacement, relative to the replacement itself.
+Prior work studies npm release deprecation \cite{cogo2022}, downstream
+response to npm abandonment \cite{miller2025}, recommending alternatives for
+declining npm packages \cite{mujahid2023}, and dependency-network evolution
+including Packagist \cite{decan2019}; none measures this residual edge share
+under Composer's named-replacement mechanism.
+
+Two terminology points matter. First, Packagist/Composer call this
+\emph{abandoned}, not deprecated; we retain the project name but use the
+registry's term. Second, the quantity is a share of direct declaration
+\emph{edges}, not of projects that ``failed to migrate'': a downstream that
+requires only the replacement may be a new adopter, and a downstream that
+requires only the abandoned package may be pinned by constraints we do not
+observe. We therefore name the headline a residual old-edge share and report
+project-level and pair-level quantities alongside it.
+
+\section{Definitions and anti-inflation accounting}
+The frame is frozen before the census (SPEC\_FREEZE.md). A pair
+$(\mathrm{old},\mathrm{new})$ enters iff old's \texttt{abandoned} value is a
+syntactically valid package name new, new exists on Packagist, new is not
+itself abandoned, and new $\neq$ old. Of 484,492 listed packages,
+37,694 are abandoned with no replacement and
+902 name a non-package replacement (URL or free
+text); a further 530 name a missing replacement,
+1,589 name an itself-abandoned replacement, and
+555 name themselves. The frame is 9,261 pairs with
+7,899 unique replacements.
+
+For each pair we fetch direct dependents with \texttt{requires=require}
+(runtime only) for old and new from the Packagist API \cite{packagist-api},
+following pagination verbatim. A unique (pair, downstream) edge is
+\emph{old-only}, \emph{co-declared} (requires both), or \emph{new-only}.
+Edges whose downstream is itself abandoned (230,186),
+shares a vendor with old or new (24,057), is old/new itself
+(489), or lacks metadata (0) are excluded from the
+headline denominator and counted separately. Transitive dependents,
+\texttt{require-dev}-only, \texttt{suggest}, \texttt{replace},
+\texttt{provide}, and \texttt{conflict} declarations never enter the
+headline; downloads are never a denominator. The headline is
+$\mathrm{old\_only}/(\mathrm{old\_only}+\mathrm{co\_declared}+
+\mathrm{new\_only})$ over deduplicated unique (downstream, package) edges,
+computed directly as $k/n$. A post-census addendum (SPEC\_FREEZE.md)
+replaced the frozen pair-edge counting, which multiplied shared
+mega-replacements, with this unique-edge counting; the pair-edge share is
+retained as a labelled sensitivity.
+
+A pilot of 48 random frame pairs (seed 8201) found 64 old edges, 805 new
+edges, and 0 co-declared edges: a downstream still requiring the abandoned
+package almost never also requires its replacement, so
+old-only/(old edges) is degenerate near 100\% and cannot be the headline.
+The union-edge denominator is the informative, non-degenerate quantity, at
+the cost of the new-adopter caveat above.
+
+\section{Census results}
+This is a census of the frozen frame at fetch time (24 December 2026), not a
+sample: there is no sampling error and no confidence interval. Uncertainty
+is frame drift during the fetch, dependents-index semantics (audited below),
+and abandoned-field quality. We fetched 17,160 dependents lists
+(old packages plus unique replacements) at no more than 10 concurrent
+requests, the documented maximum \cite{packagist-api}; no HTTP 429 occurred.
+
+Eligible unique edges total 438,003: old-only 18,784
+(4.29\%), co-declared 306
+(0.07\%), new-only 418,913
+(95.64\%). The residual old-edge share is therefore
+4.29\% (18,784/438,003). Co-declaration among old
+edges is 1.60\% (306/19,090),
+confirming the pilot: transition states where a downstream declares both
+are rare in the index, so residual mass is almost entirely old-only rather
+than mid-migration.
+
+At pair level, 3,309 of 9,261 pairs have at least one
+eligible union edge, and 944 (28.53\% of union
+pairs) have at least one old-only edge; the median pair has
+0 old-only edges and the maximum is 1,004. At project
+level, 13,619 unique downstream projects carry an old-only edge
+among 215,399 in the union (6.32\%). The edge share is
+thus driven by a minority of pairs with many dependents, while most pairs
+have no eligible old edge at all.
+
+\begin{table}[t]
+\centering
+\footnotesize\begin{tabular}{llrrr}
+\toprule
+Abandoned & Replacement & Old-only & Co-declared & New-only \\
+\midrule
+laravelcollective/html & spatie/laravel-html & 1,004 & 2 & 77 \\
+silex/silex & symfony/flex & 754 & 0 & 719 \\
+zendframework/zendframework & laminas/laminas-mvc-skeleton & 750 & 0 & 0 \\
+swiftmailer/swiftmailer & symfony/mailer & 672 & 5 & 1,100 \\
+yiisoft/yii2-swiftmailer & yiisoft/yii2-symfonymailer & 647 & 4 & 69 \\
+symfony/swiftmailer-bundle & symfony/mailer & 617 & 5 & 1,100 \\
+zendframework/zend-servicemanager & laminas/laminas-servicemanager & 598 & 0 & 473 \\
+guzzle/guzzle & guzzlehttp/guzzle & 547 & 8 & 33,360 \\
+\bottomrule
+\end{tabular}
+\caption{Largest residual pairs by old-only edge count (eligible edges).}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig1_sensitivities.png}
+\caption{Residual old-edge share under the headline denominator
+(4.29\%, 18,784/438,003) and sensitivities that add back
+abandoned downstream, same-vendor downstream, or both.}
+\end{figure}
+
+\section{Sensitivities and structural decomposition}
+Including abandoned downstream raises the residual share to
+4.82\%
+(23,798/493,507): dead downstream cannot migrate, and
+excluding it is the conservative choice. Including same-vendor edges gives
+4.72\%
+(21,422/453,777), and including both gives
+5.19\%
+(26,436/508,959). Same-vendor pairs (old and new under one
+vendor, typically a rename) have residual share
+6.49\%
+(3,205/49,361) versus cross-vendor pairs at
+0.78\%
+(15,579/1,992,510). Old packages of type \texttt{library} sit at
+0.83\%
+(14,798/1,789,246) versus other types at
+1.58\%
+(3,986/252,625). These are disclosures, not deductions: no
+subgroup is removed from the headline beyond the frozen exclusions.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Pair union-edge bin & Old-only & Denominator & Residual \\
+\midrule
+1 & 144 & 738 & 19.51\% \\
+2-5 & 340 & 2,266 & 15.00\% \\
+6-20 & 756 & 5,910 & 12.79\% \\
+21-100 & 2,160 & 29,548 & 7.31\% \\
+>100 & 15,384 & 2,003,409 & 0.77\% \\
+\bottomrule
+\end{tabular}
+\caption{Residual share by pair size (pair-edge counting). Small pairs are
+mostly residual; large pairs are dominated by replacement adoption.}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig2_bins.png}
+\caption{Residual old-edge share by pair union-edge bin, pair-edge
+counting (counts in Table 2).}
+\end{figure}
+
+\section{Comparison with the ideation pilot}
+The ideation pilot claimed 5,502 deprecated-with-replacement packages,
+18,796 unique direct edges, and 3,534 unmigrated (18.80\%). We could not
+reproduce those numbers under documented Packagist semantics: the frame is
+9,261 pairs, not 5,502, under any funnel stage we computed; the
+registry term is abandoned, not deprecated; and the pilot's cited
+arXiv:2504.04266 is an entity-resolution paper, not an npm deprecation
+study. Arithmetically, 18.80\% cannot be old-only/(old edges), which our
+pilot and census show is near 100\% because co-declaration is
+1.60\%. It is consistent only with a union-edge denominator or an
+undisclosed filter. Our headline adopts the union denominator explicitly,
+with the new-adopter caveat stated wherever the number appears.
+
+\section{Manual audit}
+We randomly sampled 60 eligible edges (seed 8202;
+40 old-only,
+10 co-declared,
+10 new-only) and read each downstream's
+representative-version
+declarations (highest stable tag, else default branch, else most recent
+dev version) across \texttt{require}, \texttt{require-dev},
+\texttt{replace}, \texttt{provide}, \texttt{suggest}, and
+\texttt{conflict}. Single annotator; each case carries an independent
+manual note in the release data. Agreement between the dependents-index
+classification and the representative-version declarations was
+60/60. Disagreements, where present, measure
+dependents-index semantics (which downstream version Packagist indexes)
+rather than classification error, and are itemised in the audit file; they
+bound, but do not eliminate, index-semantics uncertainty in the census.
+
+\section{CLI}
+\texttt{deprecation-debt} given a package argument fetches both dependents lists
+for an abandoned-with-replacement package and prints its residual share
+using the same classification code as this paper; exit code 1 iff old-only
+edges exist, 0 iff none, 2 on fetch/parse/usage error including HTTP 429
+(hard stop, no silent fallback). \texttt{--downstream} inspects a
+project's representative-version direct requirements and reports
+abandoned-with-replacement requirements not co-declared with their
+replacement, with the same exit-code contract.
+
+\section{Limitations}
+New-only edges include new adopters, so the headline understates neither
+migration failure nor success; it is a residual declaration share.
+Abandoned-field quality varies: 902 packages name a URL or free text
+instead of a package, and some named replacements are poor successors;
+those pairs are excluded or counted as named, never reinterpreted.
+Dependents-index version semantics are not documented by Packagist; the
+audit bounds the discrepancy. Require-dev-only and transitive exposure are
+real debt but are excluded by design and would raise any broader measure.
+The census is a snapshot; abandonment and migration continue.
+
+\section{Conclusion}
+Of direct runtime declaration edges toward abandoned Packagist packages and
+their named replacements, 4.29\% still point only at the abandoned
+package. The practical implication is narrow: maintainers naming a
+replacement should expect a long residual tail concentrated in a minority
+of pairs, and downstream tooling should surface old-only declarations
+directly, as the shipped CLI does, rather than waiting for co-declaration
+transition states that barely exist.
+
+\begin{thebibliography}{9}
+\bibitem{composer-schema} Composer. \emph{composer.json schema:
+\texttt{abandoned}}. \url{https://getcomposer.org/doc/04-schema.md}
+(accessed 24 December 2026).
+\bibitem{packagist-api} Packagist. \emph{API documentation}.
+\url{https://packagist.org/apidoc} (accessed 24 December 2026).
+\bibitem{cogo2022} F.~R. Cogo, G.~A. Oliva, and A.~E. Hassan. Deprecation
+of packages and releases in software ecosystems: A case study on npm.
+\emph{IEEE Transactions on Software Engineering}, 48(7):2208--2223, 2022.
+\bibitem{miller2025} C.~Miller, M.~Jahanshahi, A.~Mockus, B.~Vasilescu,
+and C.~K\"astner. Understanding the response to open-source dependency
+abandonment in the npm ecosystem. In \emph{Proc. ICSE}, pages 2355--2367,
+2025.
+\bibitem{mujahid2023} S.~Mujahid, D.~E. Costa, R.~Abdalkareem, and
+E.~Shihab. Where to go now? Finding alternatives for declining packages
+in the npm ecosystem. In \emph{Proc. ASE}, 2023. arXiv:2308.08667.
+\bibitem{decan2019} A.~Decan, T.~Mens, and P.~Grosjean. An empirical
+comparison of dependency network evolution in seven software packaging
+ecosystems. \emph{Empirical Software Engineering}, 24(1):381--416, 2019.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,2955 @@
+{
+ "summary": {
+  "n": 60,
+  "by_class": {
+   "old_only": 40,
+   "co_declared": 10,
+   "new_only": 10
+  },
+  "agree": 60,
+  "seed": 8202,
+  "annotators": 1
+ },
+ "cases": [
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-diactoros",
+   "new": "laminas/laminas-diactoros",
+   "downstream": "sajjadkazazi/imanoor-sms",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "1.*.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-diactoros 1.*.* only; laminas-diactoros absent from every field. Old-only confirmed; pre-Laminas rename pin.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "yiisoft/yii2-swiftmailer",
+   "new": "yiisoft/yii2-symfonymailer",
+   "downstream": "silviagabs/practica2",
+   "version": "v1.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "~2.0.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.0 requires yii2-swiftmailer ~2.0.0 only; yii2-symfonymailer absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-inputfilter",
+   "new": "laminas/laminas-inputfilter",
+   "downstream": "strapieno/str-dive-log-model",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.5.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-inputfilter 2.5.* only; laminas-inputfilter absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "contao-community-alliance/composer-installer",
+   "new": "contao-community-alliance/composer-plugin",
+   "downstream": "heimrichhannot/contao-conditionalfields",
+   "version": "1.0.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.0.1 requires composer-installer * (unbounded) only; composer-plugin absent. Old-only confirmed despite wildcard constraint.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-form",
+   "new": "laminas/laminas-form",
+   "downstream": "uthando-cms/uthando-user",
+   "version": "2.5.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "2.5.0 requires zend-form 2.* only; laminas-form absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "php-http/message-factory",
+   "new": "psr/http-factory",
+   "downstream": "php-xapi/client",
+   "version": "v0.6.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^1.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.6.0 requires php-http/message-factory ^1.0 only; psr/http-factory absent. Old-only confirmed; PSR successor not adopted.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-eventmanager",
+   "new": "laminas/laminas-eventmanager",
+   "downstream": "euphio/eph-chartbeat",
+   "version": "v0.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.1 requires zend-eventmanager 2.* only; laminas-eventmanager absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-paginator",
+   "new": "laminas/laminas-paginator",
+   "downstream": "joacub/doctrine-module",
+   "version": "1.1.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^2.6",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.1.0 requires zend-paginator ^2.6 only; laminas-paginator absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-filter",
+   "new": "laminas/laminas-filter",
+   "downstream": "contentinum/content-managment-5",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.2.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-filter 2.2.* only; laminas-filter absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zfcampus/zf-rpc",
+   "new": "laminas-api-tools/api-tools-rpc",
+   "downstream": "strapieno/str-place-cover-api",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "~1.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zfcampus/zf-rpc ~1.0 only; laminas-api-tools successor absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "vierbergenlars/php-semver",
+   "new": "composer/semver",
+   "downstream": "docit/core",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "3.0.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires vierbergenlars/php-semver 3.0.* only; composer/semver absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "jenssegers/mongodb",
+   "new": "mongodb/laravel-mongodb",
+   "downstream": "isotopes/profiler",
+   "version": "1.1.4",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^3.6",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.1.4 requires jenssegers/mongodb ^3.6 only; mongodb/laravel-mongodb absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "tightenco/collect",
+   "new": "illuminate/collections",
+   "downstream": "marcusyan/adldap2",
+   "version": "11",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "Version 11 requires tightenco/collect * only; illuminate/collections absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "http-interop/http-server-middleware",
+   "new": "psr/http-server-middleware",
+   "downstream": "jstormes/html-gateway",
+   "version": "0.0.5",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^1.0.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "0.0.5 requires http-interop/http-server-middleware ^1.0.0 only; psr successor absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-diactoros",
+   "new": "laminas/laminas-diactoros",
+   "downstream": "swop/github-webhook-middleware",
+   "version": "v1.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^1.3",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.0 requires zend-diactoros ^1.3 only; laminas-diactoros absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "web-token/jwt-checker",
+   "new": "web-token/jwt-library",
+   "downstream": "limefamily/yii2-keycloak",
+   "version": "dev-main",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": ">=1.0 <3.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-main requires web-token/jwt-checker >=1.0 <3.0 only; jwt-library absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-feed",
+   "new": "laminas/laminas-feed",
+   "downstream": "nogo/feedbox",
+   "version": "v0.2.4",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.2.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.2.4 requires zend-feed 2.2.* only; laminas-feed absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "tightenco/collect",
+   "new": "illuminate/collections",
+   "downstream": "norse-blue/seidr",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^5.6",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires tightenco/collect ^5.6 only; illuminate/collections absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "sendinblue/api-v3-sdk",
+   "new": "getbrevo/brevo-php",
+   "downstream": "myqaa/laravel-sendinblue",
+   "version": "v3.5.4",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^7.4.4",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v3.5.4 requires sendinblue/api-v3-sdk ^7.4.4 only; getbrevo/brevo-php absent. Old-only confirmed; vendor rebrand not followed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "php-http/message-factory",
+   "new": "psr/http-factory",
+   "downstream": "simivar/poczta-polska-tracking",
+   "version": "v0.3.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^1.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.3.0 requires php-http/message-factory ^1.0 only; psr/http-factory absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "tightenco/collect",
+   "new": "illuminate/collections",
+   "downstream": "thecrypticace/lazy",
+   "version": "v1.1.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^5.4",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.1.0 requires tightenco/collect ^5.4 only; illuminate/collections absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "sensio/generator-bundle",
+   "new": "symfony/maker-bundle",
+   "downstream": "libre-informatique/lisem-project",
+   "version": "0.6.4",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^3.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "0.6.4 requires sensio/generator-bundle ^3.0 only; symfony/maker-bundle absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-expressive",
+   "new": "mezzio/mezzio",
+   "downstream": "donurks/phrest",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.0.3",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-expressive 2.0.3 (exact) only; mezzio absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "silex/silex",
+   "new": "symfony/flex",
+   "downstream": "symfonyx/clickhouse-service-provider",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "~2.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires silex/silex ~2.0 only; symfony/flex absent (and is a weak successor semantically). Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "tightenco/collect",
+   "new": "illuminate/collections",
+   "downstream": "harumimax/gen-diff",
+   "version": "1.2",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^6.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.2 requires tightenco/collect ^6.0 only; illuminate/collections absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "maximebf/debugbar",
+   "new": "php-debugbar/php-debugbar",
+   "downstream": "sitesupra/sitesupra",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "1.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires maximebf/debugbar 1.* only; php-debugbar successor absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "typo3/neos",
+   "new": "neos/neos",
+   "downstream": "pure/translation",
+   "version": "0.1.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.x",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "0.1.0 requires typo3/neos 2.x only; neos/neos absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "drupal-composer/drupal-scaffold",
+   "new": "drupal/core-composer-scaffold",
+   "downstream": "lakedrops/drupal-8-commerce",
+   "version": "v1.0.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^2.5",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.0.0 requires drupal-scaffold ^2.5 only; drupal/core-composer-scaffold absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-permissions-acl",
+   "new": "laminas/laminas-permissions-acl",
+   "downstream": "syscover/pulsar",
+   "version": "2.0.22",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.5.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "2.0.22 requires zend-permissions-acl 2.5.* only; laminas successor absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-form",
+   "new": "laminas/laminas-form",
+   "downstream": "osflab/osf",
+   "version": "3.0.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.11",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "3.0.0 requires zend-form 2.11 only; laminas-form absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-view",
+   "new": "laminas/laminas-view",
+   "downstream": "snapshotpl/zf-snap-geoip",
+   "version": "2.6.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^2.8.1",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "2.6.0 requires zend-view ^2.8.1 only; laminas-view absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-validator",
+   "new": "laminas/laminas-validator",
+   "downstream": "wfcms/cms-base-bundle",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.1.x",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-validator 2.1.x only; laminas-validator absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "php-http/message-factory",
+   "new": "psr/http-factory",
+   "downstream": "diglin/sylius-api-php-client",
+   "version": "1.2.10",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^v1.0",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.2.10 requires php-http/message-factory ^v1.0 only; psr/http-factory absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "yiisoft/yii2-swiftmailer",
+   "new": "yiisoft/yii2-symfonymailer",
+   "downstream": "suver/yii2-notifications",
+   "version": "1.0.6",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.0.6 requires yii2-swiftmailer * only; yii2-symfonymailer absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-stratigility",
+   "new": "laminas/laminas-stratigility",
+   "downstream": "reliv/pipe-rat",
+   "version": "0.6.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "0.6.0 requires zend-stratigility 2.* only; laminas-stratigility absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-modulemanager",
+   "new": "laminas/laminas-modulemanager",
+   "downstream": "daemonalchemist/atp-core",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "2.3.*",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires zend-modulemanager 2.3.* only; laminas successor absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "web-token/jwt-signature-algorithm-ecdsa",
+   "new": "web-token/jwt-library",
+   "downstream": "ridibooks/oauth2",
+   "version": "v0.3.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^2.1",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.3.1 requires jwt-signature-algorithm-ecdsa ^2.1 only; jwt-library absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "sensio/buzz-bundle",
+   "new": "symfony/flex",
+   "downstream": "manyrus/sms-bundle",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "dev-master",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires sensio/buzz-bundle dev-master only; symfony/flex absent and semantically unrelated successor. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "zendframework/zend-http",
+   "new": "laminas/laminas-http",
+   "downstream": "zfr/zfr-rest",
+   "version": "v0.5.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "~2.2",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.5.0 requires zend-http ~2.2 only; laminas-http absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "old_only",
+   "old": "symfony/debug",
+   "new": "symfony/error-handler",
+   "downstream": "izejuy/gem-chess",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": false,
+     "old_constraint": "^4.2",
+     "new_constraint": null
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires symfony/debug ^4.2 only; symfony/error-handler absent. Old-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "jeremeamia/superclosure",
+   "new": "opis/closure",
+   "downstream": "microweber/microweber",
+   "version": "v2.0.23",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "*",
+     "new_constraint": "^3.6@dev"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v2.0.23 requires both jeremeamia/superclosure * and opis/closure ^3.6@dev. Co-declared confirmed; genuine transition state.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "leafo/scssphp",
+   "new": "scssphp/scssphp",
+   "downstream": "skadmin-utils/webloader",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^0.8",
+     "new_constraint": "^1.12"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires both leafo/scssphp ^0.8 and scssphp/scssphp ^1.12. Co-declared confirmed across the rename.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "container-interop/container-interop",
+   "new": "psr/container",
+   "downstream": "salamander/webworker",
+   "version": "2.4.6",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^1.2",
+     "new_constraint": "^1.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "2.4.6 requires both container-interop ^1.2 and psr/container ^1.0. Co-declared confirmed; PSR transition.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "symfony/lts",
+   "new": "symfony/flex",
+   "downstream": "mukadi/wp-sf-skeleton",
+   "version": "1.0.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^4@dev",
+     "new_constraint": "^1.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.0.1 requires both symfony/lts ^4@dev and symfony/flex ^1.0. Co-declared confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "react/http-client",
+   "new": "react/http",
+   "downstream": "irto/oauth2-proxy",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "0.*",
+     "new_constraint": "0.*"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires both react/http-client 0.* and react/http 0.*. Co-declared confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "symfony/lts",
+   "new": "symfony/flex",
+   "downstream": "oom-patchara/forex_symfony",
+   "version": "1.2",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^3",
+     "new_constraint": "^1.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.2 requires both symfony/lts ^3 and symfony/flex ^1.0. Co-declared confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "nystudio107/craft-eagerbeaver",
+   "new": "craftcms/cms",
+   "downstream": "solutiondrop/craft3-starter",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^1.0.4",
+     "new_constraint": "^3.0.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires both craft-eagerbeaver ^1.0.4 and craftcms/cms ^3.0.0. Co-declared confirmed; replacement is the host CMS, not a like-for-like successor.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "container-interop/container-interop",
+   "new": "psr/container",
+   "downstream": "facile-it/laminas-link-headers-module",
+   "version": "1.0.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^1.2",
+     "new_constraint": "^1.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.0.0 requires both container-interop ^1.2 and psr/container ^1.0. Co-declared confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "nystudio107/craft-eagerbeaver",
+   "new": "craftcms/cms",
+   "downstream": "pennebaker/craft",
+   "version": "1.0.27",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^1.0.3",
+     "new_constraint": "^3.0.10.3"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "1.0.27 requires both craft-eagerbeaver ^1.0.3 and craftcms/cms ^3.0.10.3. Co-declared confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "co_declared",
+   "old": "graham-campbell/throttle",
+   "new": "laravel/framework",
+   "downstream": "michele-angioni/message-board",
+   "version": "v2.0.2",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": true,
+     "new": true,
+     "old_constraint": "^5.0",
+     "new_constraint": "~5.1"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v2.0.2 requires both graham-campbell/throttle ^5.0 and laravel/framework ~5.1. Co-declared confirmed; replacement is the framework itself.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "tekton/support",
+   "new": "illuminate/support",
+   "downstream": "mr3od/laravel-textbee-channel",
+   "version": "v1.0.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.0.1 requires illuminate/support ^12.0||^13.0 only; tekton/support absent. New-only confirmed; modern Laravel adopter, likely never used old.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "davidhirtz/yii2-curl",
+   "new": "guzzlehttp/guzzle",
+   "downstream": "fabsan12/buscador-cursos",
+   "version": "v1.1.2",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^7.3"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.1.2 requires guzzlehttp/guzzle ^7.3 only; davidhirtz/yii2-curl absent. New-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "astrotomic/laravel-cachable-attributes",
+   "new": "illuminate/database",
+   "downstream": "codecontrol-be/eloquence-hookable",
+   "version": "v8.0.1",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": ">=8.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v8.0.1 requires illuminate/database >=8.0 only; astrotomic cachable-attributes absent. New-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "http-interop/http-factory",
+   "new": "psr/http-factory",
+   "downstream": "php-sso/oauth-server",
+   "version": "v1.3.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^1.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.3.0 requires psr/http-factory ^1.0 only; http-interop/http-factory absent. New-only confirmed; PSR-native.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "bulton-fr/call-curl",
+   "new": "guzzlehttp/guzzle",
+   "downstream": "tarolpotato/guzzle-jsonrpc",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^7.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires guzzle ^7.0 only; bulton-fr/call-curl absent. New-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "jolicht/apigility-client",
+   "new": "guzzlehttp/guzzle",
+   "downstream": "snijder/bunq-api-client",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "~5.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires guzzle ~5.0 only; jolicht/apigility-client absent. New-only confirmed, though guzzle constraint is old.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "healthengine/laravel-chronos",
+   "new": "laravel/framework",
+   "downstream": "lomkit/laravel-access-control",
+   "version": "v1.0.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^13.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.0.0 requires laravel/framework ^13.0 only; healthengine/laravel-chronos absent. New-only confirmed; new adopter.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "graham-campbell/passwd",
+   "new": "illuminate/support",
+   "downstream": "tiden/telemetry-laravel",
+   "version": "v1.2.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v1.2.0 requires illuminate/support ^12.0||^13.0 only; graham-campbell/passwd absent. New-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "dragon-code/support",
+   "new": "illuminate/support",
+   "downstream": "eleme/laravel-guzzle",
+   "version": "v0.3.0",
+   "version_kind": "stable",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "~4.0"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "v0.3.0 requires illuminate/support ~4.0 only; dragon-code/support absent. New-only confirmed.",
+   "agree": true
+  },
+  {
+   "edge_class": "new_only",
+   "old": "solophp/query-builder",
+   "new": "doctrine/dbal",
+   "downstream": "appcia/webwork-core",
+   "version": "dev-master",
+   "version_kind": "default_branch",
+   "downstream_abandoned": null,
+   "declarations": {
+    "require": {
+     "old": false,
+     "new": true,
+     "old_constraint": null,
+     "new_constraint": "2.4.*"
+    },
+    "require-dev": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "replace": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "provide": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "suggest": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    },
+    "conflict": {
+     "old": false,
+     "new": false,
+     "old_constraint": null,
+     "new_constraint": null
+    }
+   },
+   "manual_note": "dev-master requires doctrine/dbal 2.4.* only; solophp/query-builder absent. New-only confirmed.",
+   "agree": true
+  }
+ ]
+}

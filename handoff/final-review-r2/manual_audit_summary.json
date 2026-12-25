@@ -1,0 +1,622 @@
+{
+ "cases": [
+  {
+   "agree": true,
+   "downstream": "sajjadkazazi/imanoor-sms",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-diactoros 1.*.* only; laminas-diactoros absent from every field. Old-only confirmed; pre-Laminas rename pin.",
+   "new": "laminas/laminas-diactoros",
+   "old": "zendframework/zend-diactoros",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "silviagabs/practica2",
+   "edge_class": "old_only",
+   "manual_note": "v1.0 requires yii2-swiftmailer ~2.0.0 only; yii2-symfonymailer absent. Old-only confirmed.",
+   "new": "yiisoft/yii2-symfonymailer",
+   "old": "yiisoft/yii2-swiftmailer",
+   "version": "v1.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "strapieno/str-dive-log-model",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-inputfilter 2.5.* only; laminas-inputfilter absent. Old-only confirmed.",
+   "new": "laminas/laminas-inputfilter",
+   "old": "zendframework/zend-inputfilter",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "heimrichhannot/contao-conditionalfields",
+   "edge_class": "old_only",
+   "manual_note": "1.0.1 requires composer-installer * (unbounded) only; composer-plugin absent. Old-only confirmed despite wildcard constraint.",
+   "new": "contao-community-alliance/composer-plugin",
+   "old": "contao-community-alliance/composer-installer",
+   "version": "1.0.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "uthando-cms/uthando-user",
+   "edge_class": "old_only",
+   "manual_note": "2.5.0 requires zend-form 2.* only; laminas-form absent. Old-only confirmed.",
+   "new": "laminas/laminas-form",
+   "old": "zendframework/zend-form",
+   "version": "2.5.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "php-xapi/client",
+   "edge_class": "old_only",
+   "manual_note": "v0.6.0 requires php-http/message-factory ^1.0 only; psr/http-factory absent. Old-only confirmed; PSR successor not adopted.",
+   "new": "psr/http-factory",
+   "old": "php-http/message-factory",
+   "version": "v0.6.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "euphio/eph-chartbeat",
+   "edge_class": "old_only",
+   "manual_note": "v0.1 requires zend-eventmanager 2.* only; laminas-eventmanager absent. Old-only confirmed.",
+   "new": "laminas/laminas-eventmanager",
+   "old": "zendframework/zend-eventmanager",
+   "version": "v0.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "joacub/doctrine-module",
+   "edge_class": "old_only",
+   "manual_note": "1.1.0 requires zend-paginator ^2.6 only; laminas-paginator absent. Old-only confirmed.",
+   "new": "laminas/laminas-paginator",
+   "old": "zendframework/zend-paginator",
+   "version": "1.1.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "contentinum/content-managment-5",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-filter 2.2.* only; laminas-filter absent. Old-only confirmed.",
+   "new": "laminas/laminas-filter",
+   "old": "zendframework/zend-filter",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "strapieno/str-place-cover-api",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zfcampus/zf-rpc ~1.0 only; laminas-api-tools successor absent. Old-only confirmed.",
+   "new": "laminas-api-tools/api-tools-rpc",
+   "old": "zfcampus/zf-rpc",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "docit/core",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires vierbergenlars/php-semver 3.0.* only; composer/semver absent. Old-only confirmed.",
+   "new": "composer/semver",
+   "old": "vierbergenlars/php-semver",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "isotopes/profiler",
+   "edge_class": "old_only",
+   "manual_note": "1.1.4 requires jenssegers/mongodb ^3.6 only; mongodb/laravel-mongodb absent. Old-only confirmed.",
+   "new": "mongodb/laravel-mongodb",
+   "old": "jenssegers/mongodb",
+   "version": "1.1.4",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "marcusyan/adldap2",
+   "edge_class": "old_only",
+   "manual_note": "Version 11 requires tightenco/collect * only; illuminate/collections absent. Old-only confirmed.",
+   "new": "illuminate/collections",
+   "old": "tightenco/collect",
+   "version": "11",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "jstormes/html-gateway",
+   "edge_class": "old_only",
+   "manual_note": "0.0.5 requires http-interop/http-server-middleware ^1.0.0 only; psr successor absent. Old-only confirmed.",
+   "new": "psr/http-server-middleware",
+   "old": "http-interop/http-server-middleware",
+   "version": "0.0.5",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "swop/github-webhook-middleware",
+   "edge_class": "old_only",
+   "manual_note": "v1.0 requires zend-diactoros ^1.3 only; laminas-diactoros absent. Old-only confirmed.",
+   "new": "laminas/laminas-diactoros",
+   "old": "zendframework/zend-diactoros",
+   "version": "v1.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "limefamily/yii2-keycloak",
+   "edge_class": "old_only",
+   "manual_note": "dev-main requires web-token/jwt-checker >=1.0 <3.0 only; jwt-library absent. Old-only confirmed.",
+   "new": "web-token/jwt-library",
+   "old": "web-token/jwt-checker",
+   "version": "dev-main",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "nogo/feedbox",
+   "edge_class": "old_only",
+   "manual_note": "v0.2.4 requires zend-feed 2.2.* only; laminas-feed absent. Old-only confirmed.",
+   "new": "laminas/laminas-feed",
+   "old": "zendframework/zend-feed",
+   "version": "v0.2.4",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "norse-blue/seidr",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires tightenco/collect ^5.6 only; illuminate/collections absent. Old-only confirmed.",
+   "new": "illuminate/collections",
+   "old": "tightenco/collect",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "myqaa/laravel-sendinblue",
+   "edge_class": "old_only",
+   "manual_note": "v3.5.4 requires sendinblue/api-v3-sdk ^7.4.4 only; getbrevo/brevo-php absent. Old-only confirmed; vendor rebrand not followed.",
+   "new": "getbrevo/brevo-php",
+   "old": "sendinblue/api-v3-sdk",
+   "version": "v3.5.4",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "simivar/poczta-polska-tracking",
+   "edge_class": "old_only",
+   "manual_note": "v0.3.0 requires php-http/message-factory ^1.0 only; psr/http-factory absent. Old-only confirmed.",
+   "new": "psr/http-factory",
+   "old": "php-http/message-factory",
+   "version": "v0.3.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "thecrypticace/lazy",
+   "edge_class": "old_only",
+   "manual_note": "v1.1.0 requires tightenco/collect ^5.4 only; illuminate/collections absent. Old-only confirmed.",
+   "new": "illuminate/collections",
+   "old": "tightenco/collect",
+   "version": "v1.1.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "libre-informatique/lisem-project",
+   "edge_class": "old_only",
+   "manual_note": "0.6.4 requires sensio/generator-bundle ^3.0 only; symfony/maker-bundle absent. Old-only confirmed.",
+   "new": "symfony/maker-bundle",
+   "old": "sensio/generator-bundle",
+   "version": "0.6.4",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "donurks/phrest",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-expressive 2.0.3 (exact) only; mezzio absent. Old-only confirmed.",
+   "new": "mezzio/mezzio",
+   "old": "zendframework/zend-expressive",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "symfonyx/clickhouse-service-provider",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires silex/silex ~2.0 only; symfony/flex absent (and is a weak successor semantically). Old-only confirmed.",
+   "new": "symfony/flex",
+   "old": "silex/silex",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "harumimax/gen-diff",
+   "edge_class": "old_only",
+   "manual_note": "1.2 requires tightenco/collect ^6.0 only; illuminate/collections absent. Old-only confirmed.",
+   "new": "illuminate/collections",
+   "old": "tightenco/collect",
+   "version": "1.2",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "sitesupra/sitesupra",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires maximebf/debugbar 1.* only; php-debugbar successor absent. Old-only confirmed.",
+   "new": "php-debugbar/php-debugbar",
+   "old": "maximebf/debugbar",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "pure/translation",
+   "edge_class": "old_only",
+   "manual_note": "0.1.0 requires typo3/neos 2.x only; neos/neos absent. Old-only confirmed.",
+   "new": "neos/neos",
+   "old": "typo3/neos",
+   "version": "0.1.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "lakedrops/drupal-8-commerce",
+   "edge_class": "old_only",
+   "manual_note": "v1.0.0 requires drupal-scaffold ^2.5 only; drupal/core-composer-scaffold absent. Old-only confirmed.",
+   "new": "drupal/core-composer-scaffold",
+   "old": "drupal-composer/drupal-scaffold",
+   "version": "v1.0.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "syscover/pulsar",
+   "edge_class": "old_only",
+   "manual_note": "2.0.22 requires zend-permissions-acl 2.5.* only; laminas successor absent. Old-only confirmed.",
+   "new": "laminas/laminas-permissions-acl",
+   "old": "zendframework/zend-permissions-acl",
+   "version": "2.0.22",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "osflab/osf",
+   "edge_class": "old_only",
+   "manual_note": "3.0.0 requires zend-form 2.11 only; laminas-form absent. Old-only confirmed.",
+   "new": "laminas/laminas-form",
+   "old": "zendframework/zend-form",
+   "version": "3.0.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "snapshotpl/zf-snap-geoip",
+   "edge_class": "old_only",
+   "manual_note": "2.6.0 requires zend-view ^2.8.1 only; laminas-view absent. Old-only confirmed.",
+   "new": "laminas/laminas-view",
+   "old": "zendframework/zend-view",
+   "version": "2.6.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "wfcms/cms-base-bundle",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-validator 2.1.x only; laminas-validator absent. Old-only confirmed.",
+   "new": "laminas/laminas-validator",
+   "old": "zendframework/zend-validator",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "diglin/sylius-api-php-client",
+   "edge_class": "old_only",
+   "manual_note": "1.2.10 requires php-http/message-factory ^v1.0 only; psr/http-factory absent. Old-only confirmed.",
+   "new": "psr/http-factory",
+   "old": "php-http/message-factory",
+   "version": "1.2.10",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "suver/yii2-notifications",
+   "edge_class": "old_only",
+   "manual_note": "1.0.6 requires yii2-swiftmailer * only; yii2-symfonymailer absent. Old-only confirmed.",
+   "new": "yiisoft/yii2-symfonymailer",
+   "old": "yiisoft/yii2-swiftmailer",
+   "version": "1.0.6",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "reliv/pipe-rat",
+   "edge_class": "old_only",
+   "manual_note": "0.6.0 requires zend-stratigility 2.* only; laminas-stratigility absent. Old-only confirmed.",
+   "new": "laminas/laminas-stratigility",
+   "old": "zendframework/zend-stratigility",
+   "version": "0.6.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "daemonalchemist/atp-core",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires zend-modulemanager 2.3.* only; laminas successor absent. Old-only confirmed.",
+   "new": "laminas/laminas-modulemanager",
+   "old": "zendframework/zend-modulemanager",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "ridibooks/oauth2",
+   "edge_class": "old_only",
+   "manual_note": "v0.3.1 requires jwt-signature-algorithm-ecdsa ^2.1 only; jwt-library absent. Old-only confirmed.",
+   "new": "web-token/jwt-library",
+   "old": "web-token/jwt-signature-algorithm-ecdsa",
+   "version": "v0.3.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "manyrus/sms-bundle",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires sensio/buzz-bundle dev-master only; symfony/flex absent and semantically unrelated successor. Old-only confirmed.",
+   "new": "symfony/flex",
+   "old": "sensio/buzz-bundle",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "zfr/zfr-rest",
+   "edge_class": "old_only",
+   "manual_note": "v0.5.0 requires zend-http ~2.2 only; laminas-http absent. Old-only confirmed.",
+   "new": "laminas/laminas-http",
+   "old": "zendframework/zend-http",
+   "version": "v0.5.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "izejuy/gem-chess",
+   "edge_class": "old_only",
+   "manual_note": "dev-master requires symfony/debug ^4.2 only; symfony/error-handler absent. Old-only confirmed.",
+   "new": "symfony/error-handler",
+   "old": "symfony/debug",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "microweber/microweber",
+   "edge_class": "co_declared",
+   "manual_note": "v2.0.23 requires both jeremeamia/superclosure * and opis/closure ^3.6@dev. Co-declared confirmed; genuine transition state.",
+   "new": "opis/closure",
+   "old": "jeremeamia/superclosure",
+   "version": "v2.0.23",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "skadmin-utils/webloader",
+   "edge_class": "co_declared",
+   "manual_note": "dev-master requires both leafo/scssphp ^0.8 and scssphp/scssphp ^1.12. Co-declared confirmed across the rename.",
+   "new": "scssphp/scssphp",
+   "old": "leafo/scssphp",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "salamander/webworker",
+   "edge_class": "co_declared",
+   "manual_note": "2.4.6 requires both container-interop ^1.2 and psr/container ^1.0. Co-declared confirmed; PSR transition.",
+   "new": "psr/container",
+   "old": "container-interop/container-interop",
+   "version": "2.4.6",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "mukadi/wp-sf-skeleton",
+   "edge_class": "co_declared",
+   "manual_note": "1.0.1 requires both symfony/lts ^4@dev and symfony/flex ^1.0. Co-declared confirmed.",
+   "new": "symfony/flex",
+   "old": "symfony/lts",
+   "version": "1.0.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "irto/oauth2-proxy",
+   "edge_class": "co_declared",
+   "manual_note": "dev-master requires both react/http-client 0.* and react/http 0.*. Co-declared confirmed.",
+   "new": "react/http",
+   "old": "react/http-client",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "oom-patchara/forex_symfony",
+   "edge_class": "co_declared",
+   "manual_note": "1.2 requires both symfony/lts ^3 and symfony/flex ^1.0. Co-declared confirmed.",
+   "new": "symfony/flex",
+   "old": "symfony/lts",
+   "version": "1.2",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "solutiondrop/craft3-starter",
+   "edge_class": "co_declared",
+   "manual_note": "dev-master requires both craft-eagerbeaver ^1.0.4 and craftcms/cms ^3.0.0. Co-declared confirmed; replacement is the host CMS, not a like-for-like successor.",
+   "new": "craftcms/cms",
+   "old": "nystudio107/craft-eagerbeaver",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "facile-it/laminas-link-headers-module",
+   "edge_class": "co_declared",
+   "manual_note": "1.0.0 requires both container-interop ^1.2 and psr/container ^1.0. Co-declared confirmed.",
+   "new": "psr/container",
+   "old": "container-interop/container-interop",
+   "version": "1.0.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "pennebaker/craft",
+   "edge_class": "co_declared",
+   "manual_note": "1.0.27 requires both craft-eagerbeaver ^1.0.3 and craftcms/cms ^3.0.10.3. Co-declared confirmed.",
+   "new": "craftcms/cms",
+   "old": "nystudio107/craft-eagerbeaver",
+   "version": "1.0.27",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "michele-angioni/message-board",
+   "edge_class": "co_declared",
+   "manual_note": "v2.0.2 requires both graham-campbell/throttle ^5.0 and laravel/framework ~5.1. Co-declared confirmed; replacement is the framework itself.",
+   "new": "laravel/framework",
+   "old": "graham-campbell/throttle",
+   "version": "v2.0.2",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "mr3od/laravel-textbee-channel",
+   "edge_class": "new_only",
+   "manual_note": "v1.0.1 requires illuminate/support ^12.0||^13.0 only; tekton/support absent. New-only confirmed; modern Laravel adopter, likely never used old.",
+   "new": "illuminate/support",
+   "old": "tekton/support",
+   "version": "v1.0.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "fabsan12/buscador-cursos",
+   "edge_class": "new_only",
+   "manual_note": "v1.1.2 requires guzzlehttp/guzzle ^7.3 only; davidhirtz/yii2-curl absent. New-only confirmed.",
+   "new": "guzzlehttp/guzzle",
+   "old": "davidhirtz/yii2-curl",
+   "version": "v1.1.2",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "codecontrol-be/eloquence-hookable",
+   "edge_class": "new_only",
+   "manual_note": "v8.0.1 requires illuminate/database >=8.0 only; astrotomic cachable-attributes absent. New-only confirmed.",
+   "new": "illuminate/database",
+   "old": "astrotomic/laravel-cachable-attributes",
+   "version": "v8.0.1",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "php-sso/oauth-server",
+   "edge_class": "new_only",
+   "manual_note": "v1.3.0 requires psr/http-factory ^1.0 only; http-interop/http-factory absent. New-only confirmed; PSR-native.",
+   "new": "psr/http-factory",
+   "old": "http-interop/http-factory",
+   "version": "v1.3.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "tarolpotato/guzzle-jsonrpc",
+   "edge_class": "new_only",
+   "manual_note": "dev-master requires guzzle ^7.0 only; bulton-fr/call-curl absent. New-only confirmed.",
+   "new": "guzzlehttp/guzzle",
+   "old": "bulton-fr/call-curl",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "snijder/bunq-api-client",
+   "edge_class": "new_only",
+   "manual_note": "dev-master requires guzzle ~5.0 only; jolicht/apigility-client absent. New-only confirmed, though guzzle constraint is old.",
+   "new": "guzzlehttp/guzzle",
+   "old": "jolicht/apigility-client",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  },
+  {
+   "agree": true,
+   "downstream": "lomkit/laravel-access-control",
+   "edge_class": "new_only",
+   "manual_note": "v1.0.0 requires laravel/framework ^13.0 only; healthengine/laravel-chronos absent. New-only confirmed; new adopter.",
+   "new": "laravel/framework",
+   "old": "healthengine/laravel-chronos",
+   "version": "v1.0.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "tiden/telemetry-laravel",
+   "edge_class": "new_only",
+   "manual_note": "v1.2.0 requires illuminate/support ^12.0||^13.0 only; graham-campbell/passwd absent. New-only confirmed.",
+   "new": "illuminate/support",
+   "old": "graham-campbell/passwd",
+   "version": "v1.2.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "eleme/laravel-guzzle",
+   "edge_class": "new_only",
+   "manual_note": "v0.3.0 requires illuminate/support ~4.0 only; dragon-code/support absent. New-only confirmed.",
+   "new": "illuminate/support",
+   "old": "dragon-code/support",
+   "version": "v0.3.0",
+   "version_kind": "stable"
+  },
+  {
+   "agree": true,
+   "downstream": "appcia/webwork-core",
+   "edge_class": "new_only",
+   "manual_note": "dev-master requires doctrine/dbal 2.4.* only; solophp/query-builder absent. New-only confirmed.",
+   "new": "doctrine/dbal",
+   "old": "solophp/query-builder",
+   "version": "dev-master",
+   "version_kind": "default_branch"
+  }
+ ],
+ "note": "Slim version of data/manual_audit.json: every case and manual_note retained; declaration-state payloads omitted.",
+ "summary": {
+  "agree": 60,
+  "annotators": 1,
+  "by_class": {
+   "co_declared": 10,
+   "new_only": 10,
+   "old_only": 40
+  },
+  "by_class_disagreement_upper95_pct": {
+   "co_declared": 25.89,
+   "new_only": 25.89,
+   "old_only": 7.22
+  },
+  "disagreement_upper95_pct": 4.87,
+  "n": 60,
+  "seed": 8202
+ }
+}

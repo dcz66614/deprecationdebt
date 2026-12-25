@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deprecation-debt"
+version = "1.0.0"
+description = "Residual direct-dependency edges on abandoned Packagist packages naming a replacement"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+license = {text = "MIT"}
+
+[project.scripts]
+deprecation-debt = "deprecation_debt.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
